@@ -81,9 +81,8 @@ Rotas protegidas exigem o cabeçalho `Authorization: Bearer <token>`.
 | 409 | E-mail já cadastrado; excluir autor que ainda possui livros |
 | 500 | Erro interno |
 
-## Testes (Postman)
+## Testes (Thunder Client)
 
-Importe `biblioteca_api.postman_collection.json` no Postman e execute a coleção
-(Collection Runner) com a API rodando. As 16 requisições estão numeradas conforme o
+Importe `biblioteca_api.postman_collection.json` no Thunder Client e execute a com a API rodando. As 16 requisições estão numeradas conforme o
 enunciado e cada uma valida o código HTTP esperado. O token é salvo automaticamente
 nas variáveis da coleção.
